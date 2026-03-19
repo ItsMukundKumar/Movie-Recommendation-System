@@ -69,7 +69,7 @@ movie-recommendation-system/
 ## ▶️ Run Locally
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/movie-recommendation-system.git
+git clone https://github.com/ItsMukundKumar/Movie-Recommendation-System
 cd movie-recommendation-system
 pip install -r requirements.txt
 streamlit run main.py
